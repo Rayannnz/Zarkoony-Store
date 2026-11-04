@@ -14,8 +14,8 @@ export const metadata: Metadata = {
 const icon = { size: 18, strokeWidth: 1.5, "aria-hidden": true } as const;
 
 const details = [
-  { icon: <MessageCircle {...icon} />, label: "WhatsApp concierge", value: site.concierge.label, href: site.whatsapp.href },
-  { icon: <Phone {...icon} />, label: "Call", value: site.uan.label, href: `tel:${site.uan.tel}` },
+  { icon: <MessageCircle {...icon} />, label: "WhatsApp concierge", value: site.phone.label, href: site.whatsapp.href },
+  { icon: <Phone {...icon} />, label: "Call", value: site.phone.label, href: `tel:${site.phone.tel}` },
   { icon: <Mail {...icon} />, label: "E-mail", value: site.email, href: `mailto:${site.email}` },
   { icon: <Clock {...icon} />, label: "Hours", value: site.hours },
   {

@@ -90,7 +90,7 @@ export function OrderConfirmation({ orderId }: { orderId: string }) {
             <p>
               {facts.changes} Questions? {site.whatsapp.label}:{" "}
               <a href={site.whatsapp.href} className="link-underline text-black">
-                {site.concierge.label}
+                {site.phone.label}
               </a>
               .
             </p>

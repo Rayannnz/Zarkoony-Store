@@ -2,8 +2,8 @@ import { site } from "@/lib/site";
 
 const messages = [
   { href: "/shipping", text: "Stitched in Lahore, delivered across Pakistan and the United States" },
-  { href: `tel:${site.uan.tel}`, text: `Call us at: ${site.uan.label}`, primary: true },
-  { href: `tel:${site.concierge.tel}`, text: `For bespoke concierge: ${site.concierge.label}` },
+  { href: `tel:${site.phone.tel}`, text: `Call us at: ${site.phone.label}`, primary: true },
+  { href: site.whatsapp.href, text: `WhatsApp concierge: ${site.phone.label}` },
 ];
 
 // The track slides left by half its width, so it holds four copies: two are always on screen.

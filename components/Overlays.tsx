@@ -153,8 +153,7 @@ export function Overlays({ children }: { children: ReactNode }) {
                 <ChevronDown size={14} strokeWidth={1.5} aria-hidden />
               </button>
             </nav>
-            <div>{site.uan.label}</div>
-            <div>Concierge: {site.concierge.label}</div>
+            <div>Call or WhatsApp: {site.phone.label}</div>
           </div>
         </div>
       </Overlay>

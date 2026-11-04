@@ -8,9 +8,9 @@ export const site = {
     "ZARKOONY is a luxury Pakistani womenswear atelier. Every piece is custom stitched and made to order: formals, festive wear and luxury prêt, tailored to your measurements.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   internationalUrl: "https://www.zarkoony.com.pk",
-  uan: { label: "UAN 111-ZARKOONY (111-927-566)", tel: "111927566" },
-  concierge: { label: "+92 300 ZARKOONY", tel: "+92300927566" },
-  whatsapp: { label: "WhatsApp Concierge", href: "https://wa.me/92300927566" },
+  // The owner's number, for calls and WhatsApp alike.
+  phone: { label: "+92 324 1133001", tel: "+923241133001" },
+  whatsapp: { label: "WhatsApp Concierge", href: "https://wa.me/923241133001" },
   email: "concierge@zarkoony.com",
   hours: "Monday to Saturday, 10am to 6pm PKT",
   atelier: { name: "The ZARKOONY Atelier", lines: ["Gulberg III", "Lahore, Pakistan"] },
@@ -80,7 +80,7 @@ export const footerColumns = [
       { label: "Size Guide", href: "/made-to-order/size-guide" },
       { label: "Custom Orders", href: "/custom-orders" },
       { label: site.whatsapp.label, href: site.whatsapp.href },
-      { label: site.uan.label, href: `tel:${site.uan.tel}` },
+      { label: site.phone.label, href: `tel:${site.phone.tel}` },
     ],
   },
   {
